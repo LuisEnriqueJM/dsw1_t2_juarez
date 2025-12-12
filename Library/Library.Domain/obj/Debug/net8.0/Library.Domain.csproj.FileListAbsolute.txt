@@ -1,0 +1,11 @@
+C:\Users\LUISENRIQUE\Downloads\01.Cibertec\C5\C05C07_DesServWeb_I\S10_2do_examen\Library\Library.Domain\bin\Debug\net8.0\Library.Domain.deps.json
+C:\Users\LUISENRIQUE\Downloads\01.Cibertec\C5\C05C07_DesServWeb_I\S10_2do_examen\Library\Library.Domain\bin\Debug\net8.0\Library.Domain.dll
+C:\Users\LUISENRIQUE\Downloads\01.Cibertec\C5\C05C07_DesServWeb_I\S10_2do_examen\Library\Library.Domain\bin\Debug\net8.0\Library.Domain.pdb
+C:\Users\LUISENRIQUE\Downloads\01.Cibertec\C5\C05C07_DesServWeb_I\S10_2do_examen\Library\Library.Domain\obj\Debug\net8.0\Library.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LUISENRIQUE\Downloads\01.Cibertec\C5\C05C07_DesServWeb_I\S10_2do_examen\Library\Library.Domain\obj\Debug\net8.0\Library.Domain.AssemblyInfoInputs.cache
+C:\Users\LUISENRIQUE\Downloads\01.Cibertec\C5\C05C07_DesServWeb_I\S10_2do_examen\Library\Library.Domain\obj\Debug\net8.0\Library.Domain.AssemblyInfo.cs
+C:\Users\LUISENRIQUE\Downloads\01.Cibertec\C5\C05C07_DesServWeb_I\S10_2do_examen\Library\Library.Domain\obj\Debug\net8.0\Library.Domain.csproj.CoreCompileInputs.cache
+C:\Users\LUISENRIQUE\Downloads\01.Cibertec\C5\C05C07_DesServWeb_I\S10_2do_examen\Library\Library.Domain\obj\Debug\net8.0\Library.Domain.dll
+C:\Users\LUISENRIQUE\Downloads\01.Cibertec\C5\C05C07_DesServWeb_I\S10_2do_examen\Library\Library.Domain\obj\Debug\net8.0\refint\Library.Domain.dll
+C:\Users\LUISENRIQUE\Downloads\01.Cibertec\C5\C05C07_DesServWeb_I\S10_2do_examen\Library\Library.Domain\obj\Debug\net8.0\Library.Domain.pdb
+C:\Users\LUISENRIQUE\Downloads\01.Cibertec\C5\C05C07_DesServWeb_I\S10_2do_examen\Library\Library.Domain\obj\Debug\net8.0\ref\Library.Domain.dll

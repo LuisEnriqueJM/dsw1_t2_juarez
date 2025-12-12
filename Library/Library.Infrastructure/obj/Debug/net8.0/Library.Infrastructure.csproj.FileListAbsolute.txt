@@ -1,0 +1,17 @@
+C:\Users\LUISENRIQUE\Downloads\01.Cibertec\C5\C05C07_DesServWeb_I\S10_2do_examen\Library\Library.Infrastructure\bin\Debug\net8.0\Library.Infrastructure.deps.json
+C:\Users\LUISENRIQUE\Downloads\01.Cibertec\C5\C05C07_DesServWeb_I\S10_2do_examen\Library\Library.Infrastructure\bin\Debug\net8.0\Library.Infrastructure.runtimeconfig.json
+C:\Users\LUISENRIQUE\Downloads\01.Cibertec\C5\C05C07_DesServWeb_I\S10_2do_examen\Library\Library.Infrastructure\bin\Debug\net8.0\Library.Infrastructure.dll
+C:\Users\LUISENRIQUE\Downloads\01.Cibertec\C5\C05C07_DesServWeb_I\S10_2do_examen\Library\Library.Infrastructure\bin\Debug\net8.0\Library.Infrastructure.pdb
+C:\Users\LUISENRIQUE\Downloads\01.Cibertec\C5\C05C07_DesServWeb_I\S10_2do_examen\Library\Library.Infrastructure\bin\Debug\net8.0\Library.Domain.dll
+C:\Users\LUISENRIQUE\Downloads\01.Cibertec\C5\C05C07_DesServWeb_I\S10_2do_examen\Library\Library.Infrastructure\bin\Debug\net8.0\Library.Domain.pdb
+C:\Users\LUISENRIQUE\Downloads\01.Cibertec\C5\C05C07_DesServWeb_I\S10_2do_examen\Library\Library.Infrastructure\obj\Debug\net8.0\Library.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\LUISENRIQUE\Downloads\01.Cibertec\C5\C05C07_DesServWeb_I\S10_2do_examen\Library\Library.Infrastructure\obj\Debug\net8.0\Library.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LUISENRIQUE\Downloads\01.Cibertec\C5\C05C07_DesServWeb_I\S10_2do_examen\Library\Library.Infrastructure\obj\Debug\net8.0\Library.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\LUISENRIQUE\Downloads\01.Cibertec\C5\C05C07_DesServWeb_I\S10_2do_examen\Library\Library.Infrastructure\obj\Debug\net8.0\Library.Infrastructure.AssemblyInfo.cs
+C:\Users\LUISENRIQUE\Downloads\01.Cibertec\C5\C05C07_DesServWeb_I\S10_2do_examen\Library\Library.Infrastructure\obj\Debug\net8.0\Library.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\LUISENRIQUE\Downloads\01.Cibertec\C5\C05C07_DesServWeb_I\S10_2do_examen\Library\Library.Infrastructure\obj\Debug\net8.0\Library..FAF1E3BF.Up2Date
+C:\Users\LUISENRIQUE\Downloads\01.Cibertec\C5\C05C07_DesServWeb_I\S10_2do_examen\Library\Library.Infrastructure\obj\Debug\net8.0\Library.Infrastructure.dll
+C:\Users\LUISENRIQUE\Downloads\01.Cibertec\C5\C05C07_DesServWeb_I\S10_2do_examen\Library\Library.Infrastructure\obj\Debug\net8.0\refint\Library.Infrastructure.dll
+C:\Users\LUISENRIQUE\Downloads\01.Cibertec\C5\C05C07_DesServWeb_I\S10_2do_examen\Library\Library.Infrastructure\obj\Debug\net8.0\Library.Infrastructure.pdb
+C:\Users\LUISENRIQUE\Downloads\01.Cibertec\C5\C05C07_DesServWeb_I\S10_2do_examen\Library\Library.Infrastructure\obj\Debug\net8.0\Library.Infrastructure.genruntimeconfig.cache
+C:\Users\LUISENRIQUE\Downloads\01.Cibertec\C5\C05C07_DesServWeb_I\S10_2do_examen\Library\Library.Infrastructure\obj\Debug\net8.0\ref\Library.Infrastructure.dll
